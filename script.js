@@ -5,9 +5,57 @@ document.addEventListener("DOMContentLoaded", function() {
 					file: "index.html",
 					id: "index"
 				 },
+				 {	name: "Lil Baby",
+					file: "Lil Baby.html",
+					id:	"Lil Baby"
+				 },
+				 {	name: "Cucumber Quest",
+					file: "Cucumber Quest.html",
+					id: "cucumberQuest"
+				 },
+				 {	name: "Sally Face",
+					file: "Sally Face.html",
+					id: "sallyFace"
+				 },
+				 {	name: "Eric Nam",
+					file: "Eric Nam.html",
+					id: "ericNam"
+				 },
+				 {	name: "I Promised the World Deserves a Bigger Stage",
+					file: "Bigger Stage.html",
+					id: "biggerStage"
+				 },
+				 {	name: "Junie & TheHutFriends",
+					file: "JunieTheHutFriends.html",
+					id: "junieTheHutFriends"
+				 },
+				 {	name: "Leigh Bowery",
+					file: "Leigh Bowery.html",
+					id: "leighBowery"
+				 },
 				 {	name: "Ori and the Blind Forest",
 					file: "Ori and the Blind Forest.html",
 					id:"oriAndTheBlindForest"
+				 },
+				 {	name: "Jessica Vosk",
+					file: "Jessica Vosk.html",
+					id: "jessicaVosk"
+				 },
+				 {	name: "Barrett Wilbert Weed",
+					file: "Barrett Wilbert Weed.html",
+					id: "barrettWilbertWeed"
+				 },
+				 {	name: "Star Communications",
+					file: "Star Communications.html",
+					id: "starCommunications"
+				 },
+				 {	name: "Trevor Henderson",
+					file: "Trevor Henderson.html",
+					id: "trevorHenderson"
+				 },
+				 {	name: "Valentin Strykalo",
+					file: "Valentin Strykalo.html",
+					id: "valentinStrykalo"
 				 }
 				];
 

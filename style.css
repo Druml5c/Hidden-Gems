@@ -88,6 +88,10 @@ i {
 	font-style: italic;
 }
 
+ul {
+	list-style-type: disc;
+}
+
 .pageLayout {
 	display: grid;
     grid-template-columns: 3fr 1fr;
@@ -102,7 +106,6 @@ i {
 	margin-left: 5vw;
     background-color: white;
     border-radius: 2vh;
-    padding: 2vh;
 }
 
 .sectionHeader {
@@ -165,6 +168,7 @@ i {
     border-radius: 2vh;
     margin: 1vh;
 	margin-right: 5vw;
+	font-size: 1.5vw;
 }
 
 #secondaryNavigation {
@@ -207,6 +211,26 @@ i {
     gap: 2vh;
 }
 
+#home {
+	padding: 2vh;
+}
+
+#pdfLinks {
+	display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    height: fit-content;
+    gap: 2vh;
+    background-color: #FF13F0;
+    padding: 2vh;
+	padding-left: 5vh;
+    border-radius: 2vh;
+    margin: 1vh;
+	margin-right: 5vw;
+	font-size: 1.5vw;
+}
+
 
 
 @media (max-width: 1000px) {
@@ -232,5 +256,13 @@ i {
 	#directionsSmall {
 		display: block;
 		text-align: right;
+	}
+	
+	#primaryNavigation {
+		font-size: 3vw;
+	}
+	
+	#pdfLinks {
+		font-size: 2vw;
 	}
 }
