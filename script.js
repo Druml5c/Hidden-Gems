@@ -9,9 +9,17 @@ document.addEventListener("DOMContentLoaded", function() {
 					file: "Lil Baby.html",
 					id:	"Lil Baby"
 				 },
+				 {	name: "Modern Baseball",
+					file: "Modern Baseball.html",
+					id: "modernBaseball"
+				 },
 				 {	name: "Cucumber Quest",
 					file: "Cucumber Quest.html",
 					id: "cucumberQuest"
+				 },
+				 {	name: "DJ Baljalvin",
+					file: "DJ Baljalvin.html",
+					id: "djBaljalvin"
 				 },
 				 {	name: "Sally Face",
 					file: "Sally Face.html",
@@ -28,6 +36,10 @@ document.addEventListener("DOMContentLoaded", function() {
 				 {	name: "Junie & TheHutFriends",
 					file: "JunieTheHutFriends.html",
 					id: "junieTheHutFriends"
+				 },
+				 {	name: "Khamari",
+					file: "Khamari.html",
+					id: "khamari"
 				 },
 				 {	name: "Leigh Bowery",
 					file: "Leigh Bowery.html",
@@ -56,6 +68,10 @@ document.addEventListener("DOMContentLoaded", function() {
 				 {	name: "Valentin Strykalo",
 					file: "Valentin Strykalo.html",
 					id: "valentinStrykalo"
+				 },
+				 {	name: "Yeule",
+					file: "Yeule",
+					id:	"yeule"
 				 }
 				];
 
